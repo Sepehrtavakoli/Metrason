@@ -1,0 +1,259 @@
+{
+  "matches": {
+    "small-9x3": [
+      {
+        "A": "AB(d=3,hand)",
+        "B": "Random",
+        "games": 200,
+        "A_wins": 198,
+        "draws": 0,
+        "A_losses": 2,
+        "A_score": 0.99,
+        "A_score_ci95": [
+          0.9762101776661191,
+          1.0037898223338808
+        ],
+        "avg_plies": 31.39,
+        "end_reasons": {
+          "no_moves": 170,
+          "hats": 30
+        },
+        "A_stats": {
+          "nodes_per_move": 63.00852003786684,
+          "ms_per_move": 1.2074468027772585,
+          "avg_depth": 2.945093089302619,
+          "cutoff_ratio": 0.15422638901409297
+        },
+        "B_stats": {
+          "nodes_per_move": 0.0,
+          "ms_per_move": 0.007706404309858779,
+          "avg_depth": 0.0,
+          "cutoff_ratio": null
+        },
+        "title": "AB3-hand vs Random"
+      },
+      {
+        "A": "AB(d=3,hand)",
+        "B": "Greedy",
+        "games": 200,
+        "A_wins": 197,
+        "draws": 0,
+        "A_losses": 3,
+        "A_score": 0.985,
+        "A_score_ci95": [
+          0.9681536888310823,
+          1.0018463111689178
+        ],
+        "avg_plies": 31.995,
+        "end_reasons": {
+          "no_moves": 158,
+          "hats": 42
+        },
+        "A_stats": {
+          "nodes_per_move": 62.884341085271316,
+          "ms_per_move": 1.2364529962783237,
+          "avg_depth": 2.942015503875969,
+          "cutoff_ratio": 0.15271545645506454
+        },
+        "B_stats": {
+          "nodes_per_move": 3.8248267170762444,
+          "ms_per_move": 0.0788841446117967,
+          "avg_depth": 0.0,
+          "cutoff_ratio": 0.0
+        },
+        "title": "AB3-hand vs Greedy"
+      },
+      {
+        "A": "AB(d=3,learned)",
+        "B": "Random",
+        "games": 200,
+        "A_wins": 199,
+        "draws": 1,
+        "A_losses": 0,
+        "A_score": 0.9975,
+        "A_score_ci95": [
+          0.9905790210230057,
+          1.0044209789769944
+        ],
+        "avg_plies": 30.36,
+        "end_reasons": {
+          "no_moves": 167,
+          "hats": 33
+        },
+        "A_stats": {
+          "nodes_per_move": 64.26308943089431,
+          "ms_per_move": 1.2362242295940202,
+          "avg_depth": 2.9411382113821136,
+          "cutoff_ratio": 0.15087875552226873
+        },
+        "B_stats": {
+          "nodes_per_move": 0.0,
+          "ms_per_move": 0.0076218538536255475,
+          "avg_depth": 0.0,
+          "cutoff_ratio": null
+        },
+        "title": "AB3-learned vs Random"
+      },
+      {
+        "A": "AB(d=3,learned)",
+        "B": "Greedy",
+        "games": 200,
+        "A_wins": 198,
+        "draws": 0,
+        "A_losses": 2,
+        "A_score": 0.99,
+        "A_score_ci95": [
+          0.9762101776661191,
+          1.0037898223338808
+        ],
+        "avg_plies": 31.335,
+        "end_reasons": {
+          "no_moves": 145,
+          "hats": 55
+        },
+        "A_stats": {
+          "nodes_per_move": 68.04206198608476,
+          "ms_per_move": 1.1946860056930733,
+          "avg_depth": 2.944655281467426,
+          "cutoff_ratio": 0.14484380592054807
+        },
+        "B_stats": {
+          "nodes_per_move": 3.7384863123993557,
+          "ms_per_move": 0.07030098486292051,
+          "avg_depth": 0.0,
+          "cutoff_ratio": 0.0
+        },
+        "title": "AB3-learned vs Greedy"
+      },
+      {
+        "A": "AB(d=3,learned)",
+        "B": "AB(d=3,hand)",
+        "games": 200,
+        "A_wins": 118,
+        "draws": 0,
+        "A_losses": 82,
+        "A_score": 0.59,
+        "A_score_ci95": [
+          0.5218353816118655,
+          0.6581646183881344
+        ],
+        "avg_plies": 33.81,
+        "end_reasons": {
+          "no_moves": 171,
+          "hats": 29
+        },
+        "A_stats": {
+          "nodes_per_move": 62.070035460992905,
+          "ms_per_move": 0.9517965493496321,
+          "avg_depth": 2.884160756501182,
+          "cutoff_ratio": 0.16447904020567022
+        },
+        "B_stats": {
+          "nodes_per_move": 61.05624629958555,
+          "ms_per_move": 0.9389259123736641,
+          "avg_depth": 2.864712847838958,
+          "cutoff_ratio": 0.16464159652457236
+        },
+        "title": "AB3-learned vs AB3-hand"
+      },
+      {
+        "A": "AB(d=4,hand)",
+        "B": "AB(d=2,hand)",
+        "games": 200,
+        "A_wins": 130,
+        "draws": 0,
+        "A_losses": 70,
+        "A_score": 0.65,
+        "A_score_ci95": [
+          0.583895385940163,
+          0.716104614059837
+        ],
+        "avg_plies": 33.885,
+        "end_reasons": {
+          "no_moves": 168,
+          "hats": 32
+        },
+        "A_stats": {
+          "nodes_per_move": 129.49041015048687,
+          "ms_per_move": 1.8025479896723104,
+          "avg_depth": 3.8014163470050164,
+          "cutoff_ratio": 0.2344984424953799
+        },
+        "B_stats": {
+          "nodes_per_move": 17.249409681227863,
+          "ms_per_move": 0.2715605670007578,
+          "avg_depth": 1.884887839433294,
+          "cutoff_ratio": 0.1538132475488099
+        },
+        "title": "AB4-hand vs AB2-hand"
+      },
+      {
+        "A": "AB(d=3,hand)",
+        "B": "AB(d=1,hand)",
+        "games": 200,
+        "A_wins": 193,
+        "draws": 0,
+        "A_losses": 7,
+        "A_score": 0.965,
+        "A_score_ci95": [
+          0.9395294248200006,
+          0.9904705751799994
+        ],
+        "avg_plies": 33.255,
+        "end_reasons": {
+          "no_moves": 147,
+          "hats": 53
+        },
+        "A_stats": {
+          "nodes_per_move": 60.82845188284519,
+          "ms_per_move": 1.0376272857135895,
+          "avg_depth": 2.945008965929468,
+          "cutoff_ratio": 0.15314053809720338
+        },
+        "B_stats": {
+          "nodes_per_move": 3.7573373676248107,
+          "ms_per_move": 0.08328741180034004,
+          "avg_depth": 0.9074130105900151,
+          "cutoff_ratio": 0.0
+        },
+        "title": "AB3-hand vs AB1-hand"
+      }
+    ]
+  },
+  "pruning": {
+    "small-9x3": {
+      "minimax (no pruning)": {
+        "positions": 30,
+        "avg_nodes": 162.53333333333333,
+        "avg_ms": 2.9202233666656716,
+        "reduction_vs_minimax": 0.0
+      },
+      "alpha-beta": {
+        "positions": 30,
+        "avg_nodes": 97.86666666666666,
+        "avg_ms": 1.7202466333344546,
+        "reduction_vs_minimax": 0.39786710418375726
+      },
+      "alpha-beta + ordering": {
+        "positions": 30,
+        "avg_nodes": 47.666666666666664,
+        "avg_ms": 0.8666649666660456,
+        "reduction_vs_minimax": 0.706726825266612
+      },
+      "alpha-beta + ordering + TT + ID": {
+        "positions": 30,
+        "avg_nodes": 67.36666666666666,
+        "avg_ms": 1.3196255333336164,
+        "reduction_vs_minimax": 0.5855209187858901
+      }
+    }
+  },
+  "branching": {
+    "small-9x3": {
+      "avg_branching": 4.254160363086233,
+      "max_branching": 10,
+      "avg_game_length": 33.05
+    }
+  },
+  "pairs": 100
+}
